@@ -1,0 +1,35 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/MattieTK/busybar-apps.git
+    commit_sha: acca9ab8c5966197707654ca1a9fb435352087d7
+    subdir: scores
+
+category: info-feeds
+
+short_description: "Live scores in team colours for 15 leagues: Premier League, Champions League, NFL, NBA, MLB, NHL and more."
+
+description: |
+  Today's games for your league, each team on its own colours with the score below its name. Live games come first, with the clock running; then your teams, then what is still to come. When one of your teams scores, the bar jumps to that game and lights its LED.
+
+  **Leagues:** Premier League, Championship, Champions League, Europa League, LaLiga, Bundesliga, Serie A, Ligue 1, Scottish Premiership, MLS, NFL, NBA, WNBA, MLB and NHL.
+
+  **Setup:** it starts with the Premier League; choose another league on the bar. To follow your own teams, type their short names, such as ARS,LIV, in the page your bar serves (open its address in a browser, then **Apps**). No account needed.
+
+  **Where scores come from:** ESPN's public score pages. This is an unofficial source: it needs no key or account, and can change without notice. Scores can be a minute or so behind.
+
+  **Privacy:** it asks ESPN for the games of your league. Your list of teams stays on the bar. Nothing goes to the author. [Privacy policy](https://github.com/MattieTK/busybar-apps/blob/main/PRIVACY.md).
+
+  An independent app, not affiliated with ESPN, the leagues or the teams.
+
+controls:
+  start: "Refresh now"
+  encoder: "Previous or next game"
+  ok: "Details: full names, venue and kick-off, or the live situation"
+  back: "Exit the app"
+
+changelog: "First release."
+
+screenshots:
+  - catalog/front-1.png
+  - catalog/front-2.png
